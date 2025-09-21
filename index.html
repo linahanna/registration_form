@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Assignment</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/6.6.6/css/flag-icons.min.css">
+  
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+
+    <video class="video-background" autoplay muted loop playsinline>
+    <source src="background.mp4" type="video/mp4">
+    </video>
+    
+    <div class="form-container">
+      <button class="close-btn">&times;</button>
+      <button id="sound-btn" type="button">🔊</button>
+     <h2>
+  <span class="stars">˖ ࣪ ⊹</span>
+  &nbsp;&nbsp;&nbsp;ℜ𝔢𝔤𝔦𝔰𝔱𝔯𝔞𝔱𝔦𝔬𝔫&nbsp;&nbsp;&nbsp;
+  <span class="stars">⊹ ࣪ ˖</span>
+</h2>
+
+
+    <form id="registerForm" action="profile.php" method="POST">
+      
+      <!-- Full Name -->
+        <div class="input-group">
+        <input type="text" id="fullname" name="fullname" required placeholder=" ">
+        <label for="fullname">Full Name<span class="required"> *</span></label>
+        <span class="icon"><i class="fa-regular fa-user"></i></span>
+        </div>
+
+      <!-- Email -->
+        <div class="input-group">
+        <input type="email" id="email" name="email" required placeholder=" ">
+        <label for="email">Email<span class="required"> *</span></label>
+        <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+        </div>
+
+      <!-- Password -->
+        <div class="input-group">
+        <input type="password" id="password" name="password" required placeholder=" ">
+        <label for="password">Password<span class="required"> *</span></label>
+        <span class="icon"><i class="fa-solid fa-lock"></i></span>
+        </div>
+
+      <!-- Confirm Password -->
+        <div class="input-group">
+        <input type="password" id="confirm-password" name="confirm-password" required placeholder=" ">
+        <label for="confirm-password">Confirm Password<span class="required"> *</span></label>
+        <span class="icon"><i class="fa-solid fa-lock"></i></span>
+        </div>
+
+      <!-- Gender -->
+            <div>
+        <label>Gender<span class="required"> *</span></label>
+        <div class="gender-options">
+            <label>
+            <input type="radio" name="gender" value="male" class="gender-male" required>
+            Male
+            </label>
+            <label>
+            <input type="radio" name="gender" value="female" class="gender-female" required>
+            Female
+            </label>
+        </div>
+        </div>
+
+      <!-- Country -->
+      <!-- Country Dropdown -->
+       <div>
+          <label>Country<span class="required"> *</span></label>
+        <div class="input-group">
+        <div class="custom-dropdown" id="country-dropdown">
+            <button type="button" class="dropdown-btn placeholder">
+            <span class="icon"></span>
+            <span class="dropdown-text">Select your country</span>
+            </button>
+            <ul class="dropdown-list">
+            <li data-value="afghanistan"><span class="fi fi-af"></span> Afghanistan</li>
+            <li data-value="albania"><span class="fi fi-al"></span> Albania</li>
+            <li data-value="algeria"><span class="fi fi-dz"></span> Algeria</li>
+            <li data-value="andorra"><span class="fi fi-ad"></span> Andorra</li>
+            <li data-value="angola"><span class="fi fi-ao"></span> Angola</li>
+            <li data-value="antigua-and-barbuda"><span class="fi fi-ag"></span> Antigua and Barbuda</li>
+            <li data-value="argentina"><span class="fi fi-ar"></span> Argentina</li>
+            <li data-value="armenia"><span class="fi fi-am"></span> Armenia</li>
+            <li data-value="australia"><span class="fi fi-au"></span> Australia</li>
+            <li data-value="austria"><span class="fi fi-at"></span> Austria</li>
+            <li data-value="azerbaijan"><span class="fi fi-az"></span> Azerbaijan</li>
+            <li data-value="bahamas"><span class="fi fi-bs"></span> Bahamas</li>
+            <li data-value="bahrain"><span class="fi fi-bh"></span> Bahrain</li>
+            <li data-value="bangladesh"><span class="fi fi-bd"></span> Bangladesh</li>
+            <li data-value="barbados"><span class="fi fi-bb"></span> Barbados</li>
+            <li data-value="belarus"><span class="fi fi-by"></span> Belarus</li>
+            <li data-value="belgium"><span class="fi fi-be"></span> Belgium</li>
+            <li data-value="belize"><span class="fi fi-bz"></span> Belize</li>
+            <li data-value="benin"><span class="fi fi-bj"></span> Benin</li>
+            <li data-value="bhutan"><span class="fi fi-bt"></span> Bhutan</li>
+            <li data-value="bolivia"><span class="fi fi-bo"></span> Bolivia</li>
+            <li data-value="bosnia-and-herzegovina"><span class="fi fi-ba"></span> Bosnia and Herzegovina</li>
+            <li data-value="botswana"><span class="fi fi-bw"></span> Botswana</li>
+            <li data-value="brazil"><span class="fi fi-br"></span> Brazil</li>
+            <li data-value="brunei"><span class="fi fi-bn"></span> Brunei</li>
+            <li data-value="bulgaria"><span class="fi fi-bg"></span> Bulgaria</li>
+            <li data-value="burkina-faso"><span class="fi fi-bf"></span> Burkina Faso</li>
+            <li data-value="burundi"><span class="fi fi-bi"></span> Burundi</li>
+            <li data-value="cabo-verde"><span class="fi fi-cv"></span> Cabo Verde</li>
+            <li data-value="cambodia"><span class="fi fi-kh"></span> Cambodia</li>
+            <li data-value="cameroon"><span class="fi fi-cm"></span> Cameroon</li>
+            <li data-value="canada"><span class="fi fi-ca"></span> Canada</li>
+            <li data-value="central-african-republic"><span class="fi fi-cf"></span> Central African Republic</li>
+            <li data-value="chad"><span class="fi fi-td"></span> Chad</li>
+            <li data-value="chile"><span class="fi fi-cl"></span> Chile</li>
+            <li data-value="china"><span class="fi fi-cn"></span> China</li>
+            <li data-value="colombia"><span class="fi fi-co"></span> Colombia</li>
+            <li data-value="comoros"><span class="fi fi-km"></span> Comoros</li>
+            <li data-value="congo"><span class="fi fi-cg"></span> Congo</li>
+            <li data-value="costa-rica"><span class="fi fi-cr"></span> Costa Rica</li>
+            <li data-value="croatia"><span class="fi fi-hr"></span> Croatia</li>
+            <li data-value="cuba"><span class="fi fi-cu"></span> Cuba</li>
+            <li data-value="cyprus"><span class="fi fi-cy"></span> Cyprus</li>
+            <li data-value="czechia"><span class="fi fi-cz"></span> Czechia</li>
+            <li data-value="denmark"><span class="fi fi-dk"></span> Denmark</li>
+            <li data-value="djibouti"><span class="fi fi-dj"></span> Djibouti</li>
+            <li data-value="dominica"><span class="fi fi-dm"></span> Dominica</li>
+            <li data-value="dominican-republic"><span class="fi fi-do"></span> Dominican Republic</li>
+            <li data-value="ecuador"><span class="fi fi-ec"></span> Ecuador</li>
+            <li data-value="egypt"><span class="fi fi-eg"></span> Egypt</li>
+            <li data-value="el-salvador"><span class="fi fi-sv"></span> El Salvador</li>
+            <li data-value="equatorial-guinea"><span class="fi fi-gq"></span> Equatorial Guinea</li>
+            <li data-value="eritrea"><span class="fi fi-er"></span> Eritrea</li>
+            <li data-value="estonia"><span class="fi fi-ee"></span> Estonia</li>
+            <li data-value="eswatini"><span class="fi fi-sz"></span> Eswatini</li>
+            <li data-value="ethiopia"><span class="fi fi-et"></span> Ethiopia</li>
+            <li data-value="fiji"><span class="fi fi-fj"></span> Fiji</li>
+            <li data-value="finland"><span class="fi fi-fi"></span> Finland</li>
+            <li data-value="france"><span class="fi fi-fr"></span> France</li>
+            <li data-value="gabon"><span class="fi fi-ga"></span> Gabon</li>
+            <li data-value="gambia"><span class="fi fi-gm"></span> Gambia</li>
+            <li data-value="georgia"><span class="fi fi-ge"></span> Georgia</li>
+            <li data-value="germany"><span class="fi fi-de"></span> Germany</li>
+            <li data-value="ghana"><span class="fi fi-gh"></span> Ghana</li>
+            <li data-value="greece"><span class="fi fi-gr"></span> Greece</li>
+            <li data-value="grenada"><span class="fi fi-gd"></span> Grenada</li>
+            <li data-value="guatemala"><span class="fi fi-gt"></span> Guatemala</li>
+            <li data-value="guinea"><span class="fi fi-gn"></span> Guinea</li>
+            <li data-value="guinea-bissau"><span class="fi fi-gw"></span> Guinea-Bissau</li>
+            <li data-value="guyana"><span class="fi fi-gy"></span> Guyana</li>
+            <li data-value="haiti"><span class="fi fi-ht"></span> Haiti</li>
+            <li data-value="honduras"><span class="fi fi-hn"></span> Honduras</li>
+            <li data-value="hungary"><span class="fi fi-hu"></span> Hungary</li>
+            <li data-value="iceland"><span class="fi fi-is"></span> Iceland</li>
+            <li data-value="india"><span class="fi fi-in"></span> India</li>
+            <li data-value="indonesia"><span class="fi fi-id"></span> Indonesia</li>
+            <li data-value="iran"><span class="fi fi-ir"></span> Iran</li>
+            <li data-value="iraq"><span class="fi fi-iq"></span> Iraq</li>
+            <li data-value="ireland"><span class="fi fi-ie"></span> Ireland</li>
+            <li data-value="israel"><span class="fi fi-il"></span> Israel</li>
+            <li data-value="italy"><span class="fi fi-it"></span> Italy</li>
+            <li data-value="jamaica"><span class="fi fi-jm"></span> Jamaica</li>
+            <li data-value="japan"><span class="fi fi-jp"></span> Japan</li>
+            <li data-value="jordan"><span class="fi fi-jo"></span> Jordan</li>
+            <li data-value="kazakhstan"><span class="fi fi-kz"></span> Kazakhstan</li>
+            <li data-value="kenya"><span class="fi fi-ke"></span> Kenya</li>
+            <li data-value="kiribati"><span class="fi fi-ki"></span> Kiribati</li>
+            <li data-value="kuwait"><span class="fi fi-kw"></span> Kuwait</li>
+            <li data-value="kyrgyzstan"><span class="fi fi-kg"></span> Kyrgyzstan</li>
+            <li data-value="laos"><span class="fi fi-la"></span> Laos</li>
+            <li data-value="latvia"><span class="fi fi-lv"></span> Latvia</li>
+            <li data-value="lebanon"><span class="fi fi-lb"></span> Lebanon</li>
+            <li data-value="lesotho"><span class="fi fi-ls"></span> Lesotho</li>
+            <li data-value="liberia"><span class="fi fi-lr"></span> Liberia</li>
+            <li data-value="libya"><span class="fi fi-ly"></span> Libya</li>
+            <li data-value="liechtenstein"><span class="fi fi-li"></span> Liechtenstein</li>
+            <li data-value="lithuania"><span class="fi fi-lt"></span> Lithuania</li>
+            <li data-value="luxembourg"><span class="fi fi-lu"></span> Luxembourg</li>
+            <li data-value="madagascar"><span class="fi fi-mg"></span> Madagascar</li>
+            <li data-value="malawi"><span class="fi fi-mw"></span> Malawi</li>
+            <li data-value="malaysia"><span class="fi fi-my"></span> Malaysia</li>
+            <li data-value="maldives"><span class="fi fi-mv"></span> Maldives</li>
+            <li data-value="mali"><span class="fi fi-ml"></span> Mali</li>
+            <li data-value="malta"><span class="fi fi-mt"></span> Malta</li>
+            <li data-value="marshall-islands"><span class="fi fi-mh"></span> Marshall Islands</li>
+            <li data-value="mauritania"><span class="fi fi-mr"></span> Mauritania</li>
+            <li data-value="mauritius"><span class="fi fi-mu"></span> Mauritius</li>
+            <li data-value="mexico"><span class="fi fi-mx"></span> Mexico</li>
+            <li data-value="micronesia"><span class="fi fi-fm"></span> Micronesia</li>
+            <li data-value="moldova"><span class="fi fi-md"></span> Moldova</li>
+            <li data-value="monaco"><span class="fi fi-mc"></span> Monaco</li>
+            <li data-value="mongolia"><span class="fi fi-mn"></span> Mongolia</li>
+            <li data-value="montenegro"><span class="fi fi-me"></span> Montenegro</li>
+            <li data-value="morocco"><span class="fi fi-ma"></span> Morocco</li>
+            <li data-value="mozambique"><span class="fi fi-mz"></span> Mozambique</li>
+            <li data-value="myanmar"><span class="fi fi-mm"></span> Myanmar</li>
+            <li data-value="namibia"><span class="fi fi-na"></span> Namibia</li>
+            <li data-value="nauru"><span class="fi fi-nr"></span> Nauru</li>
+            <li data-value="nepal"><span class="fi fi-np"></span> Nepal</li>
+            <li data-value="netherlands"><span class="fi fi-nl"></span> Netherlands</li>
+            <li data-value="new-zealand"><span class="fi fi-nz"></span> New Zealand</li>
+            <li data-value="nicaragua"><span class="fi fi-ni"></span> Nicaragua</li>
+            <li data-value="niger"><span class="fi fi-ne"></span> Niger</li>
+            <li data-value="nigeria"><span class="fi fi-ng"></span> Nigeria</li>
+            <li data-value="north-korea"><span class="fi fi-kp"></span> North Korea</li>
+            <li data-value="north-macedonia"><span class="fi fi-mk"></span> North Macedonia</li>
+            <li data-value="norway"><span class="fi fi-no"></span> Norway</li>
+            <li data-value="oman"><span class="fi fi-om"></span> Oman</li>
+            <li data-value="pakistan"><span class="fi fi-pk"></span> Pakistan</li>
+            <li data-value="palau"><span class="fi fi-pw"></span> Palau</li>
+            <li data-value="panama"><span class="fi fi-pa"></span> Panama</li>
+            <li data-value="papua-new-guinea"><span class="fi fi-pg"></span> Papua New Guinea</li>
+            <li data-value="paraguay"><span class="fi fi-py"></span> Paraguay</li>
+            <li data-value="peru"><span class="fi fi-pe"></span> Peru</li>
+            <li data-value="philippines"><span class="fi fi-ph"></span> Philippines</li>
+            <li data-value="poland"><span class="fi fi-pl"></span> Poland</li>
+            <li data-value="portugal"><span class="fi fi-pt"></span> Portugal</li>
+            <li data-value="qatar"><span class="fi fi-qa"></span> Qatar</li>
+            <li data-value="romania"><span class="fi fi-ro"></span> Romania</li>
+            <li data-value="russia"><span class="fi fi-ru"></span> Russia</li>
+            <li data-value="rwanda"><span class="fi fi-rw"></span> Rwanda</li>
+            <li data-value="saint-kitts-and-nevis"><span class="fi fi-kn"></span> Saint Kitts and Nevis</li>
+            <li data-value="saint-lucia"><span class="fi fi-lc"></span> Saint Lucia</li>
+            <li data-value="saint-vincent-and-the-grenadines"><span class="fi fi-vc"></span> Saint Vincent and the Grenadines</li>
+            <li data-value="samoa"><span class="fi fi-ws"></span> Samoa</li>
+            <li data-value="san-marino"><span class="fi fi-sm"></span> San Marino</li>
+            <li data-value="sao-tome-and-principe"><span class="fi fi-st"></span> Sao Tome and Principe</li>
+            <li data-value="saudi-arabia"><span class="fi fi-sa"></span> Saudi Arabia</li>
+            <li data-value="senegal"><span class="fi fi-sn"></span> Senegal</li>
+            <li data-value="serbia"><span class="fi fi-rs"></span> Serbia</li>
+            <li data-value="seychelles"><span class="fi fi-sc"></span> Seychelles</li>
+            <li data-value="sierra-leone"><span class="fi fi-sl"></span> Sierra Leone</li>
+            <li data-value="singapore"><span class="fi fi-sg"></span> Singapore</li>
+            <li data-value="slovakia"><span class="fi fi-sk"></span> Slovakia</li>
+            <li data-value="slovenia"><span class="fi fi-si"></span> Slovenia</li>
+            <li data-value="solomon-islands"><span class="fi fi-sb"></span> Solomon Islands</li>
+            <li data-value="somalia"><span class="fi fi-so"></span> Somalia</li>
+            <li data-value="south-africa"><span class="fi fi-za"></span> South Africa</li>
+            <li data-value="south-korea"><span class="fi fi-kr"></span> South Korea</li>
+            <li data-value="south-sudan"><span class="fi fi-ss"></span> South Sudan</li>
+            <li data-value="spain"><span class="fi fi-es"></span> Spain</li>
+            <li data-value="sri-lanka"><span class="fi fi-lk"></span> Sri Lanka</li>
+            <li data-value="sudan"><span class="fi fi-sd"></span> Sudan</li>
+            <li data-value="suriname"><span class="fi fi-sr"></span> Suriname</li>
+            <li data-value="sweden"><span class="fi fi-se"></span> Sweden</li>
+            <li data-value="switzerland"><span class="fi fi-ch"></span> Switzerland</li>
+            <li data-value="syria"><span class="fi fi-sy"></span> Syria</li>
+            <li data-value="taiwan"><span class="fi fi-tw"></span> Taiwan</li>
+            <li data-value="tajikistan"><span class="fi fi-tj"></span> Tajikistan</li>
+            <li data-value="tanzania"><span class="fi fi-tz"></span> Tanzania</li>
+            <li data-value="thailand"><span class="fi fi-th"></span> Thailand</li>
+            <li data-value="togo"><span class="fi fi-tg"></span> Togo</li>
+            <li data-value="tonga"><span class="fi fi-to"></span> Tonga</li>
+            <li data-value="trinidad-and-tobago"><span class="fi fi-tt"></span> Trinidad and Tobago</li>
+            <li data-value="tunisia"><span class="fi fi-tn"></span> Tunisia</li>
+            <li data-value="turkey"><span class="fi fi-tr"></span> Turkey</li>
+            <li data-value="turkmenistan"><span class="fi fi-tm"></span> Turkmenistan</li>
+            <li data-value="tuvalu"><span class="fi fi-tv"></span> Tuvalu</li>
+            <li data-value="uganda"><span class="fi fi-ug"></span> Uganda</li>
+            <li data-value="ukraine"><span class="fi fi-ua"></span> Ukraine</li>
+            <li data-value="united-arab-emirates"><span class="fi fi-ae"></span> United Arab Emirates</li>
+            <li data-value="united-kingdom"><span class="fi fi-gb"></span> United Kingdom</li>
+            <li data-value="united-states"><span class="fi fi-us"></span> United States</li>
+            <li data-value="uruguay"><span class="fi fi-uy"></span> Uruguay</li>
+            <li data-value="uzbekistan"><span class="fi fi-uz"></span> Uzbekistan</li>
+            <li data-value="vanuatu"><span class="fi fi-vu"></span> Vanuatu</li>
+            <li data-value="vatican-city"><span class="fi fi-va"></span> Vatican City</li>
+            <li data-value="venezuela"><span class="fi fi-ve"></span> Venezuela</li>
+            <li data-value="vietnam"><span class="fi fi-vn"></span> Vietnam</li>
+            <li data-value="yemen"><span class="fi fi-ye"></span> Yemen</li>
+            <li data-value="zambia"><span class="fi fi-zm"></span> Zambia</li>
+            <li data-value="zimbabwe"><span class="fi fi-zw"></span> Zimbabwe</li>
+
+            </ul>
+            </div>
+            <input type="hidden" name="country" id="country" required>
+        </div>
+        </div>
+
+  
+
+      <!-- Message -->
+      <div class="full-width-left">
+        <label for="message">How Did You Hear About Us?</label>
+        <textarea id="message" name="message" rows="3" placeholder="Type here..."></textarea>
+      </div>
+
+              <div class="checkbox-container">
+          <label class="terms">
+            <input type="checkbox" name="terms" required>
+            I agree to the <a href="terms.html">terms and conditions</a>
+            <span class="required">*</span>
+          </label>
+        </div>
+
+            <div class="full-width">
+          <button type="submit" class="submit-btn">Register <span class="star star-1"></span>
+  <span class="star star-2"></span>
+  <span class="star star-3"></span>
+  <span class="star star-4"></span></button>
+          <div class="login-text">
+              Already have an account? <a href="login.html">Login</a>
+          </div>
+      </div>
+
+    </form>
+  <iframe id="sc" 
+      width="100%" 
+      height="166" 
+      scrolling="no" 
+      frameborder="no" 
+      allow="autoplay"
+      style="opacity:0; position:absolute; left:0; top:0; pointer-events:none;"
+      src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/anton_sidash/carter-burwell-renesmees&auto_play=true">
+  </iframe>
+  </div>
+
+</body>
+<script src="https://w.soundcloud.com/player/api.js"></script>
+<script>
+const iframeElement = document.getElementById('sc');
+const widget = SC.Widget(iframeElement);
+
+const soundBtn = document.getElementById('sound-btn');
+let isPlaying = true;
+soundBtn.textContent = "🔊";
+
+// Start playing on first user interaction (browser autoplay restriction)
+function startSound() {
+    widget.play();
+    document.removeEventListener('click', startSound);
+}
+document.addEventListener('click', startSound);
+
+// Loop the track when it finishes
+widget.bind(SC.Widget.Events.FINISH, function() {
+    widget.play();
+});
+
+// Toggle play/pause on the button
+soundBtn.addEventListener('click', () => {
+    widget.isPaused(function(paused) {
+        if(paused){
+            widget.play();
+            soundBtn.textContent = "🔊";
+            isPlaying = true;
+        } else {
+            widget.pause();
+            soundBtn.textContent = "🔇";
+            isPlaying = false;
+        }
+    });
+});
+</script>
+
+<script>
+const dropdownBtn = document.querySelector('.dropdown-btn');
+const dropdownList = document.querySelector('.dropdown-list');
+const dropdownText = document.querySelector('.dropdown-text');
+const iconSpan = document.querySelector('.dropdown-btn .icon');
+
+// Show globe initially
+iconSpan.innerHTML = '<i class="fa fa-globe"></i>';
+
+// Toggle dropdown
+dropdownBtn.addEventListener('click', () => {
+  dropdownBtn.parentElement.classList.toggle('active');
+});
+
+// Select option
+document.querySelectorAll('.dropdown-list li').forEach(item => {
+  item.addEventListener('click', function () {
+    const selectedFlag = this.querySelector('.fi');   // flag element
+    const selectedText = this.textContent.trim();     // text
+
+    // Replace globe with flag
+    iconSpan.innerHTML = selectedFlag ? selectedFlag.outerHTML : '<i class="fa fa-globe"></i>';
+
+    // Replace text
+    dropdownText.textContent = selectedText;
+
+    // Close dropdown
+    dropdownBtn.parentElement.classList.remove('active');
+    dropdownBtn.classList.remove('placeholder');
+  });
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const dropdowns = document.querySelectorAll('.custom-dropdown');
+
+  dropdowns.forEach(dropdown => {
+    const btn = dropdown.querySelector('.dropdown-btn');
+    const list = dropdown.querySelector('.dropdown-list');
+    const hiddenInput = dropdown.querySelector('input[type="hidden"]');
+
+    if (!btn || !list) return;
+
+    // Toggle dropdown
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation(); // prevent closing immediately
+      list.style.display = (list.style.display === 'block') ? 'none' : 'block';
+    });
+
+    // Select option
+    list.querySelectorAll('li').forEach(item => {
+      item.addEventListener('click', (e) => {
+        e.stopPropagation();
+        btn.querySelector('.dropdown-text').textContent = item.textContent;
+        btn.classList.remove('placeholder');
+        btn.classList.add('selected');
+        if (hiddenInput) hiddenInput.value = item.dataset.value;
+        list.style.display = 'none'; // close after selection
+      });
+    });
+
+    // Click outside closes dropdown
+    document.addEventListener('click', (e) => {
+      if (!dropdown.contains(e.target)) {
+        list.style.display = 'none';
+      }
+    });
+  });
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const video = document.querySelector('.video-background');
+  if (!video) {
+    console.warn('No element with class .video-background found.');
+    return;
+  }
+
+  // Create button
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'video-toggle-btn';
+  btn.setAttribute('aria-pressed', String(!video.paused));
+  btn.title = video.paused ? 'Play background video' : 'Pause background video';
+  // initial icon: pause if playing, play if paused
+  btn.innerHTML = video.paused ? '<i class="fa-solid fa-play"></i>' : '<i class="fa-solid fa-pause"></i>';
+
+  // Append to body (fixed top-right)
+  document.body.appendChild(btn);
+
+  // Toggle handler
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (video.paused) {
+      // attempt to play
+      const p = video.play();
+      if (p && p.catch) {
+        // autoplay may be blocked; still update UI on success/failure
+        p.then(() => {
+          btn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+          btn.setAttribute('aria-pressed', 'true');
+          btn.title = 'Pause background video';
+        }).catch(() => {
+          // playback blocked — show play icon so user can explicitly start
+          btn.innerHTML = '<i class="fa-solid fa-play"></i>';
+          btn.setAttribute('aria-pressed', 'false');
+          btn.title = 'Play background video';
+        });
+      } else {
+        btn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+        btn.setAttribute('aria-pressed', 'true');
+        btn.title = 'Pause background video';
+      }
+    } else {
+      video.pause();
+      btn.innerHTML = '<i class="fa-solid fa-play"></i>';
+      btn.setAttribute('aria-pressed', 'false');
+      btn.title = 'Play background video';
+    }
+  });
+
+  // If video is paused/played by other code, keep the button in sync
+  video.addEventListener('play', () => {
+    btn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    btn.setAttribute('aria-pressed', 'true');
+    btn.title = 'Pause background video';
+  });
+  video.addEventListener('pause', () => {
+    btn.innerHTML = '<i class="fa-solid fa-play"></i>';
+    btn.setAttribute('aria-pressed', 'false');
+    btn.title = 'Play background video';
+  });
+});
+</script>
+
+</html>

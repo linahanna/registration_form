@@ -1,0 +1,627 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px; /* small padding for mobile */
+  background: none; /* REMOVE the solid color */
+}
+
+/* Remove default radio style */
+.gender-group input[type="radio"] {
+  appearance: none; /* hide default */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+  cursor: pointer;
+  position: relative;
+}
+
+.gender-options {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* spacing between male & female */
+}
+
+/* hide default radio */
+.gender-options input[type="radio"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  margin-right: 6px;
+  cursor: pointer;
+  position: relative;
+}
+
+/* male blue */
+.gender-options input.gender-male:checked {
+  border-color: #477091;
+  background-color:transparent;
+}
+
+/* female pink */
+.gender-options input.gender-female:checked {
+  border-color: #75505c;
+  background-color: transparent;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 60px; /* increase from 20px to 30px for more vertical spacing */
+}
+
+.form-container h2 {
+  position: relative;
+  display: table;
+  margin: 0 auto 20px;
+  font-size: 18px;
+  line-height: 1.2;
+  padding-bottom: 6px; /* space for line */
+}
+
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* behind form */
+}
+
+.form-container h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 60%; /* adjust line length */
+  height: 3px;
+  background-color: #b2b2b2;
+  border-radius: 2px;
+}
+
+.stars {
+  color: #acb096; /* white symbols */
+  text-shadow: 0 0 6px #f9f5dc; /* optional glow */
+}
+
+/* Video styling */
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Form container with blur and dark overlay */
+.form-container {
+  position: relative;
+  z-index: 1;
+  width: 670px;
+  max-width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent dark */
+  backdrop-filter: blur(12px); /* blur background behind form */
+  box-shadow: 0 8px 40px rgba(0,0,0,0.2);
+  color: #fff; /* make text readable */
+}
+
+.login-text {
+    text-align: center;       /* centers the text */
+    margin-top: 12px;         /* spacing from the button */
+    font-size: 14px;          /* adjust size to match your form */
+    color: #666;              /* subtle color to match form style */
+    font-family: inherit;     /* matches your form font */
+}
+
+.login-text a {
+    color: #4A90E2;           /* your link color */
+    text-decoration: none;    /* removes underline */
+    font-weight: 500;         /* optional: make it slightly bold */
+}
+
+.login-text a:hover {
+    text-decoration: underline;  /* underline on hover */
+}
+
+.form-group {
+    position: relative;
+    margin-bottom: 8px; /* space before checkbox */
+}
+
+.checkbox-container {
+    margin-bottom: 2px; /* space before submit button */
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #555;
+    gap: 5px; /* space between checkbox and text */
+}
+
+.terms a {
+    color: #4A90E2;
+    text-decoration: none;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+}
+
+.required {
+    color: inherit; /* matches the original required star color */
+    margin-left: 2px;
+}
+
+/* Move the globe icon */
+.custom-dropdown .icon {
+  position: absolute;
+  left: 250px;   /* adjust this to move the globe */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  margin-left: -4px; 
+  color: #fff;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.dropdown-btn .icon .fi {
+  margin-left: -5px;   /* adjust left spacing */
+  margin-right: 6px;   /* keep space between flag + text */
+  vertical-align: middle;
+}
+
+/* Button text padding to avoid overlapping globe */
+.dropdown-btn {
+  padding-left: 400px;  /* space for globe */
+  padding-right: 30px; /* space for arrow */
+  display: flex;
+ 
+}
+
+.dropdown-btn .dropdown-text {
+  color: #999; /* placeholder gray */
+}
+
+.dropdown-btn.selected .dropdown-text {
+  color:#d1d5d8; /* when selected */
+}
+
+#message::placeholder {
+    font-style: italic;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  color: #d1d5d8;            /* typed text will be white */
+  background: transparent; /* keep the transparent background */
+}
+
+/* Heading */
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #c1c1c1;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  filter: invert(1); /* turns it white on dark background */
+}
+
+.fi {
+  margin-right: 8px;       /* space between flag + country name */
+  font-size: 16px;         /* size of flag */
+  line-height: 1;          /* fix vertical alignment */
+  vertical-align: middle;  /* center with text */
+  border-radius: 2px;      /* slightly rounded corners */
+  box-shadow: 0 0 2px rgba(0,0,0,0.2); /* subtle depth */
+  opacity: 0.65;
+  border-radius: 20%;
+  top: -1px;
+}
+
+/* Grid layout */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 columns */
+  gap: 20px;
+  row-gap: 17px;
+}
+
+/* Full-width items */
+.full-width {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column; /* keeps login text below button */
+  align-items: center;    /* centers button horizontally */
+  gap: 10px;   
+}
+
+.full-width-left {
+  grid-column: span 2;
+  text-align: left;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #b9b8b8;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+  background: rgba(255,255,255,0.1);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border: 1px solid #819a98;
+}
+
+/* Gender */
+.gender-options {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+/* Button */
+button {
+  width: 50%;
+  padding: 10px;
+  background: #4e5f60;
+  color: #b9b8b8;;
+  font-size: 15px;
+  font-weight: 600;
+  border: 2px solid rgba(0, 0, 0, 0.671);;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  position: relative; /* important for absolute stars */
+}
+
+.submit-btn:hover {
+  background: #819a98;
+  transform: scale(1.02);
+  font-size: 16px;
+  font-weight:700;
+  color: #222222;
+}
+
+/* Sparkle stars */
+.submit-btn .star {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: transparent;
+  pointer-events: none;
+  filter: drop-shadow(0 0 6px #b2ab86);
+  opacity: 0;
+  transform: scale(0) rotate(45deg);
+  transition: all 0.3s ease-out;
+}
+
+.submit-btn:hover .star {
+  opacity: 1;
+  transform: scale(1) rotate(45deg);
+}
+
+/* individual star positions */
+.star-1 { top: -10px; left: -10px; }
+.star-2 { top: -5px; right: 10px; }
+.star-3 { bottom: -10px; left: 15px; }
+.star-4 { bottom: 5px; right: -10px; }
+
+/* Star shape using ::before and ::after */
+.star::before,
+.star::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: #f9f5dc;
+  transform: translate(-50%, -50%);
+}
+
+.star::before { width: 12px; height: 2px; }
+.star::after { width: 2px; height: 12px; }
+
+
+/* Floating input group */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+/* Inputs with underline only */
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #d0d7de;
+  padding: 14px 35px 10px 10px; /* space for icon */
+  font-size: 14px;
+  background: transparent;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  border-bottom: 2px solid #819a98;
+}
+
+.modal {
+    position: relative; /* needed for absolute positioning of button */
+    background-color: #fff; /* or your form background */
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px; /* adjust as needed */
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    left: 310px;
+    background-color: transparent;
+    border: none;
+    color: #fff; /* white X */
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.close-btn:hover {
+    color: #ccc; /* subtle hover effect */
+}
+
+
+/* Floating label */
+.input-group label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #666;
+  pointer-events: none;
+  transition: 0.2s ease all;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: 0px;
+  left: 5px;
+  font-size: 12px;
+  color:#d0d7de; /* make label white when floated */
+  padding: 0 4px;
+}
+
+
+/* Icon on the right */
+.input-group .icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #888;
+  pointer-events: none;
+}
+
+/* Custom dropdown styled like your inputs */
+.custom-dropdown {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  display: block;
+}
+
+/* Match dropdown to input fields */
+.dropdown-btn {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  text-align: left;
+  background: rgba(255,255,255,0.1);
+  color: #333;
+  cursor: pointer;
+  transition: border 0.2s ease;
+}
+
+.dropdown-btn:focus,
+.dropdown-btn.active {
+  border: 1px solid #819a98;
+  outline: none;
+}
+
+/* Placeholder style for dropdown button */
+.dropdown-btn.placeholder {
+  color: #999; /* light gray like placeholder */
+}
+
+.dropdown-btn::after {
+  content: "▼";
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  color: #777;
+  pointer-events: none; /* make sure it doesn’t block clicks */
+
+}
+
+.custom-dropdown.active .dropdown-btn::after {
+  content: "▲"; /* flips arrow */
+}
+
+.dropdown-btn:hover,
+.custom-dropdown.active .dropdown-btn {
+  border-color: #819a98;
+}
+
+.dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #576465c4;
+  list-style: none;
+  margin-top: 5px;
+  display: none;
+  z-index: 99;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 8px 10px;
+  border: 1px solid #d0d7de;
+  font-size: 13px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.dropdown-list li {
+  padding: 8px 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dropdown-list li:hover {
+    background-color: rgba(87, 100, 101, 0.9);  /* subtle blue highlight */
+    transition: background-color 0.2s ease;   /* smooth fade */
+}
+
+.custom-dropdown.active .dropdown-list {
+  display: block;
+}
+
+.form-container {
+  position: relative;
+  width: 650px;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+.close-btn {
+  position: absolute;
+  width:auto;
+  top: 3px;
+  left: 610px;
+  font-size: 20px;
+}
+
+#sound-btn {
+  position: absolute;
+  width:auto;
+  top: 0px;
+  left: 580px; /* left of close button */
+  font-size: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 10; /* ensure it's above everything */
+}
+
+/* VIDEO TOGGLE BUTTON — add near end of style.css */
+.video-toggle-btn {
+  position: fixed;
+  top: 14px;
+  right: 16px;
+  z-index: 9999;               /* above everything */
+  width: 40px !important;      /* override global button width */
+  height: 40px;
+  padding: 0 !important;       /* override global button padding */
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.55);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  transition: background 0.18s ease, transform 0.12s ease;
+}
+
+/* small touch effects */
+.video-toggle-btn:hover { background: rgba(0,0,0,0.72); transform: translateY(-1px); }
+.video-toggle-btn:active { transform: translateY(0); }
+.video-toggle-btn:focus { outline: 2px solid rgba(255,255,255,0.12); outline-offset: 1px; }
+
+/* ensure the inner icon fits nicely */
+.video-toggle-btn i {
+  pointer-events: none;
+  font-size: 16px;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  form {
+    grid-template-columns: 1fr; /* switch to one column */
+  }
+
+  .full-width {
+    grid-column: span 1; /* adjust full-width items */
+  }
+
+  .form-container {
+    width: 100%;
+    padding: 20px;
+  }
+}
